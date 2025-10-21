@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+}
+
+.logo{
+    width: 80px;
+    height: 70px;
+    border-radius: 50%;
+    margin-top: 0%;
+}
+.list-items{
+    list-style: none;
+    display: flex;
+    font-family: 'Roboto', sans-serif;
+    font-size: 25px;
+    color: rgba(83, 63, 74, 0.479);
+    margin-top: 25px;
+    padding: 0 15px;
+}
+.list-items li{
+    list-style: none;
+    padding: 0 15px;
+    font-size: 15px;
+}
+.login{
+    padding: 7px;
+    width: 80px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(219, 227, 215, 0.416);
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(83, 63, 74, 0.479);
+    margin-top: 15x;    
+}
+
+.banner-img{
+    width: 100vw;
+    height: 80vh;
+}
+.products{
+    display: flex;
+    margin: 20px 25px;
+    
+}
+.product-heading{
+    text-align: center;
+    font-weight: 300;
+    color: rgba(83, 63, 74, 0.719);
+    margin: 25px 0;
+}
+.products img{
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    margin-left: 8px;
+    
+}
+.products h1{
+    font-size: 16px;
+    font-weight: 300;
+    margin: 10px 8px;
+}
+
+.products p{
+    font-size: 10px;
+    font-weight: 200;
+    padding: 10px;
+    color: rgba(0, 0, 0, 0.479);
+    border-radius: 10px;
+    background-color: rgba(219, 227, 215, 0.091);
+    margin: auto;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(219, 227, 215, 0.416);
+    color: rgba(83, 63, 74, 0.719);
+    padding: 20px;
+}
+.footesr-items li {
+    list-style: none;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.about-us{
+    display: flex;
+    justify-content: space-around;
+}
+.about-us img{
+    width: 250px;;
+    height: 250px;
+    border-radius: 50%;
+    margin-right: 50px;
+}
+.about-me{
+width: 40vw;
+}
+.about-me h1{
+    font-weight: 300;
+    margin: 15px  0;
+}
+.about-me p{
+    font-weight: 200;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+.about-heading{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.Contact-us-heading{
+    text-align: center;
+    font-weight: 600;
+    color: rgba(83, 63, 74, 0.719);
+    margin: 25px 0;
+}
+.contact-us-form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    color: rgba(83, 63, 74, 0.719);
+    background-color: aliceblue;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+.contact-us-form input, .contact-form textarea{
+    padding: 8px;
+    width: 250px;
+    border-radius: 20px;
+    border: 1px solid rgba(83, 63, 74, 0.219);
+    width: 350px;
+    color: rgba(41, 11, 27, 0.719);
+    background-color: rgba(125, 147, 115, 0.091);
+}
+.contact-page-btn{
+    display: flex;
+    justify-content: center;
+}
+.contact-us-form button{
+    width: 100px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(219, 227, 215, 0.416);
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(83, 63, 74, 0.479);
+    margin-top: 15px; 
+}
+.contact-us-form button:hover{
+    background-color: rgba(83, 63, 74, 0.219);
+    color: white;
+    cursor: pointer;
+}
+@media only screen and (max-width: 768px){
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+    .list-items{
+        flex-direction: column;
+        align-items: center;
+    }
+    .products{
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-section{
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-section img{
+        margin: 0;
+        width: 80vw;
+        height: auto;
+    }
+}
+.contact-us-form button:hover{
+    background-color: rgba(83, 63, 74, 0.219);
+    color: white;
+    cursor: pointer;
+}
+.contact-us-form textarea{
+    height: auto;
+    width: 350px;
+}
+.contact-btn{
+    padding: 8px;
+    border: none;
+    width: 100px;
+    border-radius: 20px;
+    margin: 15px 0;
+    cursor: pointer;
+}
